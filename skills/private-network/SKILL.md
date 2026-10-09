@@ -12,7 +12,7 @@ A tool that answers `could not connect` for a private address (10.x, 192.168.x, 
 You cannot enrol a machine or declare a route: those are actions in the Exorails console. You can tell the user precisely what to do:
 
 1. In the environment, open **Private network** → **Add a machine**. A one-time token and an install command appear.
-2. On a machine inside the network (a bastion, a runner, a VM): run the install command, then `clemali-connect up --token …`. The machine shows as online.
+2. On a machine inside the network (a bastion, a runner, a VM): run the install command, then `exorails-connect up --token …`. The machine shows as online.
 3. In **Machines**, declare a route for each target: a name, a host and a port, for example `prod-db → 10.0.0.5:5432`. Nothing else is reachable through the machine.
 4. Back in the tool's settings, choose **Reach via** the machine and the route.
 
